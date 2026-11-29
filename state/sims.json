@@ -3284,7 +3284,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "jBhvIZ-NKOM",
-      "yt_views": 1589
+      "yt_views": 1581
     },
     {
       "date": "2026-11-25T23:11:33+00:00",
@@ -3321,7 +3321,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "JVAC6ub_Bqg",
-      "yt_views": 1647
+      "yt_views": 1639
     },
     {
       "date": "2026-11-26T11:08:17+00:00",
@@ -3376,7 +3376,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "vEjZBFdcgUU",
-      "yt_views": 1210
+      "yt_views": 1212
     },
     {
       "date": "2026-11-27T11:01:29+00:00",
@@ -3395,7 +3395,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "jcMwGWRcHfI",
-      "yt_views": 1477
+      "yt_views": 1479
     },
     {
       "date": "2026-11-27T22:48:13+00:00",
@@ -3468,7 +3468,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "z_RrgCBfNb8",
-      "yt_views": 578
+      "yt_views": 588
     },
     {
       "date": "2026-11-29T13:44:42+00:00",
@@ -3485,7 +3485,8 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "5g_OTIrYDgM"
+      "youtube_id": "5g_OTIrYDgM",
+      "yt_views": 1
     }
   ],
   "followers": [
