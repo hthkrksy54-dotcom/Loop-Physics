@@ -3560,7 +3560,8 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "F3dt1UsVaV4"
+      "youtube_id": "F3dt1UsVaV4",
+      "yt_views": 19
     }
   ],
   "followers": [
