@@ -3134,7 +3134,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "9aRJOzIldvE",
-      "yt_views": 1649
+      "yt_views": 1650
     },
     {
       "date": "2026-11-22T23:41:24+00:00",
@@ -3246,7 +3246,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "bv-v5AytRg0",
-      "yt_views": 1873
+      "yt_views": 1875
     },
     {
       "date": "2026-11-25T05:01:53+00:00",
@@ -3339,7 +3339,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "XOwnvze8wBs",
-      "yt_views": 2119
+      "yt_views": 2120
     },
     {
       "date": "2026-11-26T23:06:46+00:00",
@@ -3523,7 +3523,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "92Cv6kLIKtI",
-      "yt_views": 1221
+      "yt_views": 1226
     },
     {
       "date": "2026-12-01T04:48:48+00:00",
@@ -3542,7 +3542,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "6lbacHLgXkU",
-      "yt_views": 1292
+      "yt_views": 1296
     },
     {
       "date": "2026-12-01T11:10:31+00:00",
@@ -3561,7 +3561,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "F3dt1UsVaV4",
-      "yt_views": 1122
+      "yt_views": 1123
     },
     {
       "date": "2026-12-02T03:07:58+00:00",
@@ -3614,7 +3614,26 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "q6o_G7zyQZ8"
+      "youtube_id": "q6o_G7zyQZ8",
+      "yt_views": 751
+    },
+    {
+      "date": "2026-12-04T11:15:04+00:00",
+      "kind": "gate_rush",
+      "seed": 4,
+      "melody": "nachtmusik",
+      "timbre": "bell",
+      "title": "Run #5: Can 1 ball become 4,000 balls?",
+      "duration": 75.9,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "One ball drops into a 3D glass shaft of peg rods and multiplier gates (×2, ×3, ×5 … and red ×0 / ÷2 traps): every ball that falls through a gate becomes that many balls, until thousands of glossy spheres rain into the box at the bottom. Can it fill the box to the goal? A numbered series: RUN #N, the goal grows by 500 balls every episode.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261204-gate_rush-4",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "7VWXZTZKwIk"
     }
   ],
   "followers": [
