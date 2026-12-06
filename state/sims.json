@@ -2842,7 +2842,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "o9H_V-OtXRg",
-      "yt_views": 2180
+      "yt_views": 2181
     },
     {
       "date": "2026-11-15T09:38:47+00:00",
@@ -3339,7 +3339,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "XOwnvze8wBs",
-      "yt_views": 2120
+      "yt_views": 2122
     },
     {
       "date": "2026-11-26T23:06:46+00:00",
@@ -3542,7 +3542,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "6lbacHLgXkU",
-      "yt_views": 1352
+      "yt_views": 1349
     },
     {
       "date": "2026-12-01T11:10:31+00:00",
@@ -3596,7 +3596,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "pPvyc3gePJg",
-      "yt_views": 1031
+      "yt_views": 1032
     },
     {
       "date": "2026-12-04T07:12:32+00:00",
@@ -3615,7 +3615,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "q6o_G7zyQZ8",
-      "yt_views": 1517
+      "yt_views": 1564
     },
     {
       "date": "2026-12-04T11:15:04+00:00",
@@ -3634,7 +3634,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "7VWXZTZKwIk",
-      "yt_views": 1027
+      "yt_views": 1112
     },
     {
       "date": "2026-12-05T03:42:11+00:00",
@@ -3652,7 +3652,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "-RbqMcdt-KM",
-      "yt_views": 1446
+      "yt_views": 1676
     },
     {
       "date": "2026-12-05T13:42:46+00:00",
@@ -3669,7 +3669,24 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Ea1zWfqVl3c",
-      "yt_views": 149
+      "yt_views": 1124
+    },
+    {
+      "date": "2026-12-06T00:19:28+00:00",
+      "kind": "floor_smash",
+      "seed": 7,
+      "melody": "twinkle",
+      "timbre": "chip",
+      "title": "How many balls does it take to smash the core?",
+      "duration": 71.5,
+      "why": "rotation",
+      "quiz": false,
+      "concept": "Bouncy balls hammer a glass floor until it cracks and shatters; every broken floor turns into new balls, the swarm drops to the next, stronger floor and the camera follows it down – floor after floor, until the golden core at the bottom.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261206-floor_smash-7",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "_05rSE6HFpA"
     }
   ],
   "followers": [
