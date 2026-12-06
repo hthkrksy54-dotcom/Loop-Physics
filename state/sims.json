@@ -3005,7 +3005,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "F-cDe9Y6mS8",
-      "yt_views": 1041
+      "yt_views": 1042
     },
     {
       "date": "2026-11-19T13:50:54+00:00",
@@ -3246,7 +3246,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "bv-v5AytRg0",
-      "yt_views": 1875
+      "yt_views": 1876
     },
     {
       "date": "2026-11-25T05:01:53+00:00",
@@ -3504,7 +3504,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "7tgp5ZrHW7c",
-      "yt_views": 1247
+      "yt_views": 1249
     },
     {
       "date": "2026-11-30T11:55:25+00:00",
@@ -3615,7 +3615,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "q6o_G7zyQZ8",
-      "yt_views": 1615
+      "yt_views": 1825
     },
     {
       "date": "2026-12-04T11:15:04+00:00",
@@ -3634,7 +3634,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "7VWXZTZKwIk",
-      "yt_views": 1147
+      "yt_views": 1220
     },
     {
       "date": "2026-12-05T03:42:11+00:00",
@@ -3652,7 +3652,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "-RbqMcdt-KM",
-      "yt_views": 1695
+      "yt_views": 1825
     },
     {
       "date": "2026-12-05T13:42:46+00:00",
@@ -3669,7 +3669,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Ea1zWfqVl3c",
-      "yt_views": 1145
+      "yt_views": 1167
     },
     {
       "date": "2026-12-06T00:19:28+00:00",
@@ -3687,7 +3687,25 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "_05rSE6HFpA",
-      "yt_views": 258
+      "yt_views": 778
+    },
+    {
+      "date": "2026-12-06T13:54:27+00:00",
+      "kind": "giant_net",
+      "seed": 6,
+      "melody": "lullaby",
+      "timbre": "marimba",
+      "title": "Can the net hold the golden giant? 🎵 Name the song",
+      "duration": 78.2,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "A net of 1,296 touching spheres (3D, simulated like cloth) catches a rain of steel balls that gets faster and faster – the net sags deeper with every ball, coloured by depth – until a golden giant drops onto the pile.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261206-giant_net-6",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "vTc2R85J8so"
     }
   ],
   "followers": [
