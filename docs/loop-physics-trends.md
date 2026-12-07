@@ -1,8 +1,8 @@
 # Loop Physics – Trend-Check
 
-Stand: 2026-12-07 16:53 UTC · 136 angesagte Satisfying-Shorts der letzten 7 Tage ausgewertet · typische Länge 22 s
+Stand: 2026-12-07 17:30 UTC · 136 angesagte Satisfying-Shorts der letzten 7 Tage ausgewertet · typische Länge 22 s
 
-Diese Woche dominieren besonders die Formate Gate Rush, Bridge Run und Layer Drop. Wir nutzen diese Trends, indem wir mehr Szenen mit vielen Ringen und mehrstufigen Fallen einbauen. So bleibt unser Inhalt spannend und passt zu den aktuellen Vorlieben der Zuschauer.
+Diese Woche dominieren Bridge Run, Gate Rush und Layer Drop die Trends. Wir setzen vermehrt auf enge Laufstrecken und überraschende Fall‑Mechaniken, um die Ball‑Escape‑Fragen spannend zu halten. Die neuen Add‑Ons und Fragen regen die Community zum Mitraten und Kommentieren an.
 
 ## Konzepte
 
@@ -18,25 +18,25 @@ Neue Konzepte haben Vorrang. Warteschlange: leer. Dazwischen kommen gelaufene Ko
 | split_trampoline | 6 | ×1.41 | 5965 | 68 % |
 | tower_drop | 7 | ×1.33 | 67071 | 80 % |
 | grow | 2 | ×1.31 | 2171 | 0 % |
-| ring_breaker | 4 | ×1.3 | 3193 | 43 % |
+| ring_breaker | 4 | ×1.3 | 3193 | 44 % |
 | layer_drop | 4 | ×1.3 | 2224 | 80 % |
 | brick_core | 4 | ×1.24 | 3200 | 3 % |
-| multiply | 3 | ×1.23 | 2123 | 5 % |
 | territory | 1 | ×1.23 | 1675 | 0 % |
+| multiply | 3 | ×1.23 | 2123 | 5 % |
 | domino_scale | 4 | ×1.22 | 2412 | 5 % |
 | black_hole | 1 | ×1.21 | 1657 | 2 % |
 | snowball_roll | 3 | ×1.19 | 1679 | 80 % |
 | hidden_shape | 5 | ×1.16 | 2679 | 68 % |
-| giant_net | 5 | ×1.15 | 5097 | 40 % |
 | pumpkin_carve | 2 | ×1.15 | 1654 | 68 % |
+| giant_net | 5 | ×1.15 | 5097 | 41 % |
 | polygon | 9 | ×1.12 | 9230 | 0 % |
 | merge_2048 | 3 | ×1.11 | 1833 | 80 % |
-| softness_scale | 4 | ×1.09 | 2837 | 68 % |
 | blade_duel | 6 | ×1.09 | 3665 | 0 % |
+| softness_scale | 4 | ×1.09 | 2837 | 68 % |
 | orb_escape | 4 | ×1.07 | 2683 | 70 % |
 | bead_picture | 3 | ×1.06 | 3717 | 68 % |
-| gate_rush | 5 | ×1.05 | 2806 | 94 % |
 | hole_eater | 3 | ×1.05 | 2405 | 71 % |
+| gate_rush | 5 | ×1.05 | 2806 | 94 % |
 | pendulum | 3 | ×0.99 | 1574 | 1 % |
 | race | 2 | ×0.97 | 1967 | 25 % |
 | press_drill | 3 | ×0.93 | 2587 | 80 % |
@@ -52,7 +52,7 @@ Neue Konzepte haben Vorrang. Warteschlange: leer. Dazwischen kommen gelaufene Ko
 
 ## Angesagte Schlagwörter
 
-ball, escape, ball escape, marble, run, marble run, balls, rings, simulation, escape rings, physics, giant, asmr, giant ball, bowling
+ball, escape, ball escape, marble, marble run, run, balls, rings, simulation, escape rings, physics, giant, asmr, giant ball, bowling
 
 ## Hashtags in den Captions
 
@@ -61,14 +61,13 @@ ball, escape, ball escape, marble, run, marble run, balls, rings, simulation, es
 ## Titel-Zusätze (werden an die Frage im Video gehängt)
 
 - … – Sound on
-- … – Wait for the ending
-- … – Guess the pattern
-- … – Listen closely
 - … – Try not to blink
+- … – Listen closely
+- … – Watch till the end
+- … – Guess the pattern
 - … – Feel the physics
-- … – Watch the drop
-- … – Hear the impact
-- … – Stay till the last
+- … – Stay tuned
+- … – Enjoy the simulation
 
 ## Unsere Top 10 Reels
 
