@@ -3687,7 +3687,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "_05rSE6HFpA",
-      "yt_views": 891
+      "yt_views": 893
     },
     {
       "date": "2026-12-06T13:54:27+00:00",
@@ -3781,7 +3781,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "jQ_GtvwoOx4",
-      "yt_views": 380
+      "yt_views": 423
     },
     {
       "date": "2026-12-11T09:19:00+00:00",
@@ -3798,7 +3798,25 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "8JjjQIQrNZ8"
+      "youtube_id": "8JjjQIQrNZ8",
+      "yt_views": 578
+    },
+    {
+      "date": "2026-12-11T11:46:14+00:00",
+      "kind": "harmonograph",
+      "seed": 5,
+      "melody": "nachtmusik",
+      "timbre": "marimba",
+      "title": "What will this pendulum draw? 🎵 Name the song",
+      "duration": 78.1,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261211-harmonograph-5",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "g41-y3gUIrU"
     }
   ],
   "followers": [
