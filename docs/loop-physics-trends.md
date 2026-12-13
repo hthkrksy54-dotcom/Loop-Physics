@@ -1,8 +1,8 @@
 # Loop Physics – Trend-Check
 
-Stand: 2026-12-11 22:21 UTC · 138 angesagte Satisfying-Shorts der letzten 7 Tage ausgewertet · typische Länge 22 s
+Stand: 2026-12-13 20:18 UTC · 135 angesagte Satisfying-Shorts der letzten 7 Tage ausgewertet · typische Länge 23 s
 
-Diese Woche dominieren Bridge Run, Gate Rush und Layer Drop die Trends. Wir setzen vermehrt auf schnelle Renn- und Fall‑Simulationen mit vielen Bällen und Ringen. Die neuen Add‑Ons und Fragen laden die Zuschauer ein, aktiv mitzuraten und zu kommentieren.
+Diese Woche dominieren Renn- und Escape-Formate wie Gate Rush, Bridge Run und Crown Race. Wir kombinieren das mit beliebten Ball‑Simulationen und fügen kurze, neugierige Add‑Ons hinzu, um Kommentare zu fördern.
 
 ## Konzepte
 
@@ -12,51 +12,51 @@ Neue Konzepte haben Vorrang. Warteschlange: leer. Dazwischen kommen gelaufene Ko
 |---|---:|---:|---:|---:|
 | escape ⭐ | 10 | ×1.88 | 42889 | 5 % |
 | plinko ⭐ | 6 | ×1.8 | 6821 | 0 % |
-| stringart ⭐ | 11 | ×1.65 | 11352 | 7 % |
-| lava_climb | 6 | ×1.55 | 6771 | 71 % |
-| chladni_plate | 3 | ×1.51 | 2378 | 68 % |
-| split_trampoline | 6 | ×1.46 | 5965 | 66 % |
-| tower_drop | 8 | ×1.36 | 67071 | 81 % |
-| grow | 2 | ×1.36 | 2171 | 0 % |
-| layer_drop | 4 | ×1.35 | 2224 | 82 % |
-| ring_breaker | 4 | ×1.35 | 3193 | 43 % |
-| brick_core | 4 | ×1.29 | 3200 | 2 % |
-| multiply | 3 | ×1.27 | 2126 | 4 % |
+| stringart ⭐ | 11 | ×1.65 | 11352 | 2 % |
+| lava_climb | 6 | ×1.55 | 6771 | 76 % |
+| chladni_plate | 3 | ×1.51 | 2379 | 57 % |
+| split_trampoline | 6 | ×1.47 | 5965 | 55 % |
+| grow | 2 | ×1.36 | 2171 | 1 % |
+| tower_drop | 8 | ×1.36 | 67071 | 78 % |
+| layer_drop | 4 | ×1.35 | 2224 | 78 % |
+| ring_breaker | 4 | ×1.35 | 3193 | 51 % |
+| brick_core | 4 | ×1.29 | 3200 | 1 % |
+| multiply | 3 | ×1.27 | 2127 | 8 % |
 | territory | 1 | ×1.27 | 1675 | 0 % |
-| black_hole | 1 | ×1.26 | 1657 | 3 % |
-| domino_scale | 4 | ×1.26 | 2412 | 5 % |
-| snowball_roll | 3 | ×1.24 | 1679 | 81 % |
-| hidden_shape | 5 | ×1.2 | 2679 | 66 % |
-| giant_net | 5 | ×1.19 | 5097 | 49 % |
-| pumpkin_carve | 2 | ×1.19 | 1654 | 66 % |
+| black_hole | 1 | ×1.26 | 1657 | 5 % |
+| domino_scale | 4 | ×1.26 | 2413 | 4 % |
+| snowball_roll | 3 | ×1.24 | 1679 | 78 % |
+| hidden_shape | 5 | ×1.2 | 2679 | 55 % |
+| pumpkin_carve | 2 | ×1.19 | 1654 | 55 % |
+| giant_net | 5 | ×1.19 | 5097 | 45 % |
 | polygon | 9 | ×1.15 | 9230 | 2 % |
-| merge_2048 | 3 | ×1.15 | 1833 | 83 % |
-| softness_scale | 4 | ×1.13 | 2837 | 66 % |
+| merge_2048 | 3 | ×1.15 | 1833 | 78 % |
 | blade_duel | 6 | ×1.13 | 3665 | 0 % |
-| bead_picture | 3 | ×1.1 | 3717 | 66 % |
-| orb_escape | 4 | ×1.1 | 2683 | 67 % |
-| hole_eater | 3 | ×1.09 | 2405 | 69 % |
+| softness_scale | 4 | ×1.13 | 2837 | 55 % |
+| bead_picture | 3 | ×1.1 | 3717 | 55 % |
+| orb_escape | 4 | ×1.1 | 2683 | 55 % |
+| hole_eater | 3 | ×1.09 | 2405 | 58 % |
 | gate_rush | 5 | ×1.08 | 2806 | 95 % |
-| pendulum | 3 | ×1.02 | 1574 | 2 % |
-| race | 2 | ×1.0 | 1967 | 30 % |
-| chaos | 5 | ×0.94 | 2911 | 0 % |
-| harmonograph | 3 | ×0.92 | 1635 | 2 % |
+| pendulum | 3 | ×1.02 | 1574 | 3 % |
+| race | 2 | ×1.0 | 1967 | 34 % |
+| press_drill | 4 | ×0.91 | 2587 | 78 % |
+| harmonograph | 4 | ×0.91 | 1635 | 0 % |
 | battle | 3 | ×0.91 | 3132 | 19 % |
-| press_drill | 4 | ×0.91 | 2587 | 81 % |
-| well_duel | 3 | ×0.91 | 1374 | 70 % |
-| bridge_run | 1 | ×0.87 | 1154 | 92 % |
-| zombie_tag | 3 | ×0.86 | 3311 | 66 % |
-| critical_mass | 2 | ×0.81 | 1073 | 66 % |
-| crown_race | 3 | ×0.8 | 2582 | 70 % |
-| floor_smash | 4 | ×0.55 | 2333 | 73 % |
+| chaos | 6 | ×0.89 | 2911 | 0 % |
+| well_duel | 4 | ×0.87 | 1374 | 59 % |
+| bridge_run | 1 | ×0.87 | 1154 | 91 % |
+| zombie_tag | 3 | ×0.86 | 3311 | 71 % |
+| critical_mass | 2 | ×0.81 | 1073 | 57 % |
+| crown_race | 3 | ×0.8 | 2582 | 75 % |
+| floor_smash | 4 | ×0.59 | 2333 | 63 % |
 
 ## Angesagte Schlagwörter
 
-ball, marble, run, marble run, simulation, balls, escape, rings, ball escape, physics, bouncingball, asmr, escape rings, bowling, race
+ball, run, marble run, marble, simulation, physics, escape, rings, balls, ball escape, escape rings, wait, asmr, race, bouncingball
 
 ## Hashtags in den Captions
 
-#satisfying #oddlysatisfying #bouncingball #satisfyingvideo
+#satisfying #oddlysatisfying #physicssimulation #asmr
 
 ## Titel-Zusätze (werden an die Frage im Video gehängt)
 
@@ -64,10 +64,11 @@ ball, marble, run, marble run, simulation, balls, escape, rings, ball escape, ph
 - … – Sound on
 - … – Guess the song
 - … – Try not to blink
+- … – Watch the final drop
 - … – Listen closely
-- … – Watch the bounce
-- … – Feel the physics
-- … – Stay till the drop
+- … – See the surprise
+- … – Hold your breath
+- … – Spot the glitch
 
 ## Unsere Top 10 Reels
 
