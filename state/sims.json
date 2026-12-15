@@ -3799,7 +3799,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "8JjjQIQrNZ8",
-      "yt_views": 1727
+      "yt_views": 1755
     },
     {
       "date": "2026-12-11T11:46:14+00:00",
@@ -3834,7 +3834,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "EwxQN9AAMuY",
-      "yt_views": 941
+      "yt_views": 942
     },
     {
       "date": "2026-12-12T11:58:02+00:00",
@@ -3852,7 +3852,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Jg76B2hSi78",
-      "yt_views": 1109
+      "yt_views": 1112
     },
     {
       "date": "2026-12-13T09:46:10+00:00",
@@ -3871,7 +3871,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "unQSs9DtEZI",
-      "yt_views": 1156
+      "yt_views": 1161
     },
     {
       "date": "2026-12-14T02:11:00+00:00",
@@ -3890,7 +3890,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "KqD2RVuvs60",
-      "yt_views": 1234
+      "yt_views": 1259
     },
     {
       "date": "2026-12-14T08:04:32+00:00",
@@ -3908,7 +3908,26 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "e9EHA1bT-j0",
-      "yt_views": 981
+      "yt_views": 1009
+    },
+    {
+      "date": "2026-12-15T07:47:35+00:00",
+      "kind": "chladni_plate",
+      "seed": 3,
+      "melody": "blue_danube",
+      "timbre": "glass",
+      "title": "What will the sound draw next? 🎵 Name the song",
+      "duration": 22.6,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "A Chladni plate made of 1,681 spheres (3D) with 1,200 golden beads on it: every note thumps the plate, the beads hop off everything that vibrates and gather on the silent lines – six patterns, each more intricate, then one big thump scatters them for the loop.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261215-chladni_plate-3",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "AP4D2iDIN5A",
+      "yt_views": 0
     }
   ],
   "followers": [
