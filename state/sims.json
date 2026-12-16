@@ -3134,7 +3134,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "9aRJOzIldvE",
-      "yt_views": 1655
+      "yt_views": 1656
     },
     {
       "date": "2026-11-22T23:41:24+00:00",
@@ -3799,7 +3799,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "8JjjQIQrNZ8",
-      "yt_views": 1756
+      "yt_views": 1759
     },
     {
       "date": "2026-12-11T11:46:14+00:00",
@@ -3852,7 +3852,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Jg76B2hSi78",
-      "yt_views": 1117
+      "yt_views": 1124
     },
     {
       "date": "2026-12-13T09:46:10+00:00",
@@ -3871,7 +3871,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "unQSs9DtEZI",
-      "yt_views": 1164
+      "yt_views": 1173
     },
     {
       "date": "2026-12-14T02:11:00+00:00",
@@ -3890,7 +3890,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "KqD2RVuvs60",
-      "yt_views": 1264
+      "yt_views": 1281
     },
     {
       "date": "2026-12-14T08:04:32+00:00",
@@ -3908,7 +3908,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "e9EHA1bT-j0",
-      "yt_views": 1018
+      "yt_views": 1039
     },
     {
       "date": "2026-12-15T07:47:35+00:00",
@@ -3928,6 +3928,24 @@
       ],
       "youtube_id": "AP4D2iDIN5A",
       "yt_views": 0
+    },
+    {
+      "date": "2026-12-16T04:48:07+00:00",
+      "kind": "domino_scale",
+      "seed": 5,
+      "melody": "ode_to_joy",
+      "timbre": "pluck",
+      "title": "Every domino is bigger than the one before 🎵 Name the song",
+      "duration": 68.4,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "Domino scaling: a chain of dominoes where each one is ~9% bigger than the one before; a marble taps the first sliver, the wave grows, the camera keeps zooming out and every impact gets heavier.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261216-domino_scale-5",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "9oixadXfG9M"
     }
   ],
   "followers": [
