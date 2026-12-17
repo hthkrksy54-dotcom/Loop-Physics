@@ -3744,7 +3744,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "v8npxAZbjxg",
-      "yt_views": 1137
+      "yt_views": 1138
     },
     {
       "date": "2026-12-09T06:51:27+00:00",
@@ -3908,7 +3908,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "e9EHA1bT-j0",
-      "yt_views": 1148
+      "yt_views": 1155
     },
     {
       "date": "2026-12-15T07:47:35+00:00",
@@ -3946,7 +3946,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "9oixadXfG9M",
-      "yt_views": 1107
+      "yt_views": 1112
     },
     {
       "date": "2026-12-17T00:23:16+00:00",
@@ -3964,7 +3964,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Y9fqUJCkF7o",
-      "yt_views": 481
+      "yt_views": 706
     },
     {
       "date": "2026-12-17T08:38:14+00:00",
@@ -3981,7 +3981,25 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "v05Jf8ZJ5QU"
+      "youtube_id": "v05Jf8ZJ5QU",
+      "yt_views": 705
+    },
+    {
+      "date": "2026-12-17T11:14:13+00:00",
+      "kind": "merge_2048",
+      "seed": 8,
+      "melody": "ode_to_joy",
+      "timbre": "marimba",
+      "title": "16 + 16 = 32 … wait for the final merge",
+      "duration": 62.5,
+      "why": "rotation",
+      "quiz": false,
+      "concept": "Numbered balls bounce inside a ring and every two balls with the same number merge into the next one (16+16=32 ... 1024+1024=2048); a portal fires new 16s faster and faster, then the same numbers pull at each other until one 2048 ball is left.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261217-merge_2048-8",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "50sD4iETfU4"
     }
   ],
   "followers": [
