@@ -3376,7 +3376,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "vEjZBFdcgUU",
-      "yt_views": 1268
+      "yt_views": 1269
     },
     {
       "date": "2026-11-27T11:01:29+00:00",
@@ -3852,7 +3852,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Jg76B2hSi78",
-      "yt_views": 1131
+      "yt_views": 1132
     },
     {
       "date": "2026-12-13T09:46:10+00:00",
@@ -3982,7 +3982,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "v05Jf8ZJ5QU",
-      "yt_views": 1112
+      "yt_views": 1113
     },
     {
       "date": "2026-12-17T11:14:13+00:00",
@@ -4000,7 +4000,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "50sD4iETfU4",
-      "yt_views": 1006
+      "yt_views": 1007
     },
     {
       "date": "2026-12-18T01:35:17+00:00",
@@ -4019,7 +4019,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "CyWkCiAKaIE",
-      "yt_views": 1026
+      "yt_views": 1028
     },
     {
       "date": "2026-12-18T08:30:34+00:00",
@@ -4037,7 +4037,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "GtIndhkRYqw",
-      "yt_views": 1185
+      "yt_views": 1196
     },
     {
       "date": "2026-12-18T10:46:25+00:00",
@@ -4056,7 +4056,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "b-bT5g2qa0A",
-      "yt_views": 1065
+      "yt_views": 1072
     },
     {
       "date": "2026-12-19T01:27:00+00:00",
@@ -4075,7 +4075,25 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "GZT6gc2EspM",
-      "yt_views": 180
+      "yt_views": 885
+    },
+    {
+      "date": "2026-12-19T08:10:00+00:00",
+      "kind": "merge_2048",
+      "seed": 10,
+      "melody": "frere_jacques",
+      "timbre": "pluck",
+      "title": "Can they merge into 2048? 🎵 Name the song",
+      "duration": 75.8,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "Numbered balls bounce inside a ring and every two balls with the same number merge into the next one (16+16=32 ... 1024+1024=2048); a portal fires new 16s faster and faster, then the same numbers pull at each other until one 2048 ball is left.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261219-merge_2048-10",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "_nd35yN4UUs"
     }
   ],
   "followers": [
