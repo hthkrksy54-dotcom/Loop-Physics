@@ -3376,7 +3376,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "vEjZBFdcgUU",
-      "yt_views": 1268
+      "yt_views": 1269
     },
     {
       "date": "2026-11-27T11:01:29+00:00",
@@ -3946,7 +3946,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "9oixadXfG9M",
-      "yt_views": 1124
+      "yt_views": 1123
     },
     {
       "date": "2026-12-17T00:23:16+00:00",
@@ -3982,7 +3982,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "v05Jf8ZJ5QU",
-      "yt_views": 1109
+      "yt_views": 1112
     },
     {
       "date": "2026-12-17T11:14:13+00:00",
@@ -4000,7 +4000,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "50sD4iETfU4",
-      "yt_views": 1005
+      "yt_views": 1006
     },
     {
       "date": "2026-12-18T01:35:17+00:00",
@@ -4019,7 +4019,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "CyWkCiAKaIE",
-      "yt_views": 1022
+      "yt_views": 1026
     },
     {
       "date": "2026-12-18T08:30:34+00:00",
@@ -4037,7 +4037,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "GtIndhkRYqw",
-      "yt_views": 1180
+      "yt_views": 1185
     },
     {
       "date": "2026-12-18T10:46:25+00:00",
@@ -4056,7 +4056,25 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "b-bT5g2qa0A",
-      "yt_views": 1058
+      "yt_views": 1065
+    },
+    {
+      "date": "2026-12-19T01:27:00+00:00",
+      "kind": "tower_drop",
+      "seed": 8,
+      "melody": "carol_bells",
+      "timbre": "glass",
+      "title": "Tower #9: Can the ball fall through 140 floors?",
+      "duration": 67.5,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "A ball bounces down a spinning tower of 100+ floors, each a disc of hundreds of glossy beads (3D) with one gap: it drops through when the gap spins under it and the floor bursts into beads. Every ten floors it gets faster; the last 12 floors are smashed in FIRE MODE. A numbered series: TOWER #N, five floors more every episode, the finale teases the next tower.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261219-tower_drop-8",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "GZT6gc2EspM"
     }
   ],
   "followers": [
