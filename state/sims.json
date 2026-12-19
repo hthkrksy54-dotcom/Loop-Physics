@@ -3321,7 +3321,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "JVAC6ub_Bqg",
-      "yt_views": 1714
+      "yt_views": 1713
     },
     {
       "date": "2026-11-26T11:08:17+00:00",
@@ -3486,7 +3486,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "5g_OTIrYDgM",
-      "yt_views": 1519
+      "yt_views": 1518
     },
     {
       "date": "2026-11-30T00:31:00+00:00",
@@ -3634,7 +3634,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "7VWXZTZKwIk",
-      "yt_views": 1477
+      "yt_views": 1476
     },
     {
       "date": "2026-12-05T03:42:11+00:00",
@@ -4037,7 +4037,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "GtIndhkRYqw",
-      "yt_views": 1197
+      "yt_views": 1196
     },
     {
       "date": "2026-12-18T10:46:25+00:00",
@@ -4056,7 +4056,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "b-bT5g2qa0A",
-      "yt_views": 1073
+      "yt_views": 1072
     },
     {
       "date": "2026-12-19T01:27:00+00:00",
@@ -4075,7 +4075,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "GZT6gc2EspM",
-      "yt_views": 886
+      "yt_views": 885
     },
     {
       "date": "2026-12-19T08:10:00+00:00",
@@ -4094,7 +4094,24 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "_nd35yN4UUs",
-      "yt_views": 567
+      "yt_views": 643
+    },
+    {
+      "date": "2026-12-19T10:40:45+00:00",
+      "kind": "floor_smash",
+      "seed": 12,
+      "melody": "moonlight",
+      "timbre": "chip",
+      "title": "How many balls does it take to smash the core?",
+      "duration": 72.2,
+      "why": "rotation",
+      "quiz": false,
+      "concept": "Bouncy balls hammer a glass floor until it cracks and shatters; every broken floor turns into new balls, the swarm drops to the next, stronger floor and the camera follows it down – floor after floor, until the golden core at the bottom.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261219-floor_smash-12",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "vU33ptgLLEg"
     }
   ],
   "followers": [
