@@ -3762,7 +3762,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "auIxbjuKUxA",
-      "yt_views": 1133
+      "yt_views": 1132
     },
     {
       "date": "2026-12-10T00:59:56+00:00",
@@ -4094,7 +4094,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "_nd35yN4UUs",
-      "yt_views": 935
+      "yt_views": 936
     },
     {
       "date": "2026-12-19T10:40:45+00:00",
@@ -4112,7 +4112,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "vU33ptgLLEg",
-      "yt_views": 514
+      "yt_views": 502
     },
     {
       "date": "2026-12-20T01:10:04+00:00",
@@ -4131,7 +4131,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "2wiIyfgj820",
-      "yt_views": 1069
+      "yt_views": 1024
     },
     {
       "date": "2026-12-20T08:27:56+00:00",
@@ -4150,6 +4150,23 @@
       ],
       "youtube_id": "VeYaFA3A44w",
       "yt_views": 774
+    },
+    {
+      "date": "2026-12-20T10:44:47+00:00",
+      "kind": "bridge_run",
+      "seed": 1,
+      "melody": "blue_danube",
+      "timbre": "bell",
+      "title": "Bridge #2: Can the ball cross 525 planks in time?",
+      "duration": 65.8,
+      "why": "rotation",
+      "quiz": false,
+      "concept": "A ball hops from plank to plank across a bridge of 500+ planks made of glossy beads (3D) over an abyss while the bridge collapses behind it: every plank snaps in two and tumbles away, the collapse keeps gaining, every hop is faster (~4 → 11 hops/s) and there are holes to jump. A numbered series: BRIDGE #N, 25 planks longer every episode.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261220-bridge_run-1",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "qORoMa-XhVQ"
     }
   ],
   "followers": [
