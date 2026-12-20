@@ -3246,7 +3246,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "bv-v5AytRg0",
-      "yt_views": 1888
+      "yt_views": 1889
     },
     {
       "date": "2026-11-25T05:01:53+00:00",
@@ -3762,7 +3762,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "auIxbjuKUxA",
-      "yt_views": 1132
+      "yt_views": 1133
     },
     {
       "date": "2026-12-10T00:59:56+00:00",
@@ -4037,7 +4037,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "GtIndhkRYqw",
-      "yt_views": 1199
+      "yt_views": 1203
     },
     {
       "date": "2026-12-18T10:46:25+00:00",
@@ -4094,7 +4094,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "_nd35yN4UUs",
-      "yt_views": 926
+      "yt_views": 932
     },
     {
       "date": "2026-12-19T10:40:45+00:00",
@@ -4112,7 +4112,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "vU33ptgLLEg",
-      "yt_views": 302
+      "yt_views": 389
     },
     {
       "date": "2026-12-20T01:10:04+00:00",
@@ -4131,7 +4131,24 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "2wiIyfgj820",
-      "yt_views": 330
+      "yt_views": 997
+    },
+    {
+      "date": "2026-12-20T08:27:56+00:00",
+      "kind": "hidden_shape",
+      "seed": 10,
+      "melody": "ode_to_joy",
+      "timbre": "bell",
+      "title": "Something is pushing up this sheet of 1,600 balls – what is it?",
+      "duration": 74.3,
+      "why": "rotation",
+      "quiz": false,
+      "concept": "Invisible shapes push up a stretchy sheet of 1,600 spheres from below, bump by bump (every bump plays a note) – a ring, a heart, a star, a cat … guess each one before its name appears. Every round is quicker.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261220-hidden_shape-10",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "VeYaFA3A44w"
     }
   ],
   "followers": [
