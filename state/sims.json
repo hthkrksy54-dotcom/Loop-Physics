@@ -4184,7 +4184,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "3S60bLWIXFU",
-      "yt_views": 1095
+      "yt_views": 1098
     },
     {
       "date": "2026-12-21T09:13:57+00:00",
@@ -4202,7 +4202,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "iL2OaaCWHsU",
-      "yt_views": 1196
+      "yt_views": 1199
     },
     {
       "date": "2026-12-21T12:17:36+00:00",
@@ -4256,7 +4256,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "3wEq8CmcZUM",
-      "yt_views": 1090
+      "yt_views": 1092
     },
     {
       "date": "2026-12-22T23:21:36+00:00",
@@ -4274,7 +4274,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "pHORQz8Y7sc",
-      "yt_views": 890
+      "yt_views": 907
     },
     {
       "date": "2026-12-23T08:55:46+00:00",
@@ -4291,7 +4291,26 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "T6DOla1-mhw"
+      "youtube_id": "T6DOla1-mhw",
+      "yt_views": 377
+    },
+    {
+      "date": "2026-12-23T11:47:57+00:00",
+      "kind": "blade_duel",
+      "seed": 22,
+      "melody": "ode_to_joy",
+      "timbre": "marimba",
+      "title": "Every hit upgrades it – Who wins the duel? 🎵 Name the song",
+      "duration": 76.6,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "Two balls with spinning blades bounce around an arena; every hit cuts the other's HP and upgrades the attacker (longer blade / faster spin / harder hits) – blades that cross parry and flip their spin.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261223-blade_duel-22",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "Z9t1DIC9MP8"
     }
   ],
   "followers": [
