@@ -4202,7 +4202,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "iL2OaaCWHsU",
-      "yt_views": 1219
+      "yt_views": 1224
     },
     {
       "date": "2026-12-21T12:17:36+00:00",
@@ -4256,7 +4256,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "3wEq8CmcZUM",
-      "yt_views": 1098
+      "yt_views": 1100
     },
     {
       "date": "2026-12-22T23:21:36+00:00",
@@ -4292,7 +4292,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "T6DOla1-mhw",
-      "yt_views": 963
+      "yt_views": 1007
     },
     {
       "date": "2026-12-23T11:47:57+00:00",
@@ -4311,7 +4311,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Z9t1DIC9MP8",
-      "yt_views": 1056
+      "yt_views": 1059
     },
     {
       "date": "2026-12-23T23:17:26+00:00",
@@ -4329,7 +4329,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "MiuRN5RseJQ",
-      "yt_views": 144
+      "yt_views": 146
     },
     {
       "date": "2026-12-24T09:01:17+00:00",
@@ -4347,7 +4347,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "q_8UqWHTIZk",
-      "yt_views": 1061
+      "yt_views": 1066
     },
     {
       "date": "2026-12-24T11:55:01+00:00",
@@ -4366,7 +4366,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "ObgvkrME_Ro",
-      "yt_views": 897
+      "yt_views": 899
     },
     {
       "date": "2026-12-24T23:06:51+00:00",
@@ -4385,7 +4385,25 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "JIOoM5e23wk",
-      "yt_views": 356
+      "yt_views": 898
+    },
+    {
+      "date": "2026-12-25T09:14:39+00:00",
+      "kind": "well_duel",
+      "seed": 6,
+      "melody": "greensleeves",
+      "timbre": "glass",
+      "title": "Which gravity well swallows the other? 🎵 Name the song",
+      "duration": 76.6,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "Two heavy balls, red and blue, sink into a stretchy membrane of ~2,000 glossy beads (3D), each a gravity well. Hundreds of marbles roll in from the rim, orbit and spiral into one of the wells – every catch makes that ball heavier and its well deeper, so it catches more. The two wells circle each other closer and faster until they merge: the heavier one swallows the other.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261225-well_duel-6",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "9gdyv87W2C4"
     }
   ],
   "followers": [
