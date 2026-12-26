@@ -4167,7 +4167,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "qORoMa-XhVQ",
-      "yt_views": 1064
+      "yt_views": 1066
     },
     {
       "date": "2026-12-21T01:23:24+00:00",
@@ -4329,7 +4329,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "MiuRN5RseJQ",
-      "yt_views": 147
+      "yt_views": 148
     },
     {
       "date": "2026-12-24T09:01:17+00:00",
@@ -4347,7 +4347,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "q_8UqWHTIZk",
-      "yt_views": 1067
+      "yt_views": 1068
     },
     {
       "date": "2026-12-24T11:55:01+00:00",
@@ -4366,7 +4366,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "ObgvkrME_Ro",
-      "yt_views": 898
+      "yt_views": 987
     },
     {
       "date": "2026-12-24T23:06:51+00:00",
@@ -4385,7 +4385,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "JIOoM5e23wk",
-      "yt_views": 938
+      "yt_views": 1036
     },
     {
       "date": "2026-12-25T09:14:39+00:00",
@@ -4404,7 +4404,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "9gdyv87W2C4",
-      "yt_views": 910
+      "yt_views": 913
     },
     {
       "date": "2026-12-25T11:46:43+00:00",
@@ -4423,7 +4423,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "l0IPdAEB6ds",
-      "yt_views": 983
+      "yt_views": 986
     },
     {
       "date": "2026-12-25T23:04:58+00:00",
@@ -4442,7 +4442,25 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "gQuJZdW6jwQ",
-      "yt_views": 427
+      "yt_views": 802
+    },
+    {
+      "date": "2026-12-26T08:50:05+00:00",
+      "kind": "critical_mass",
+      "seed": 3,
+      "melody": "moonlight",
+      "timbre": "bell",
+      "title": "What if we pull out every control rod? 🎵 Name the song",
+      "duration": 68.7,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "A toy chain reaction in 3D: a platform full of glossy fuel spheres, every neutron that hits one splits it into two halves and 2–3 new neutrons. Grey bead walls (control rods) swallow neutrons. Every round rods are pulled out – the chains grow from a dozen splits to hundreds – and the last round has no rods at all.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261226-critical_mass-3",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "D3tj1CpVoH8"
     }
   ],
   "followers": [
