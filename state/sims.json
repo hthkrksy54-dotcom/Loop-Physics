@@ -3817,7 +3817,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "g41-y3gUIrU",
-      "yt_views": 920
+      "yt_views": 921
     },
     {
       "date": "2026-12-12T03:30:57+00:00",
@@ -3890,7 +3890,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "KqD2RVuvs60",
-      "yt_views": 1441
+      "yt_views": 1463
     },
     {
       "date": "2026-12-14T08:04:32+00:00",
@@ -4404,7 +4404,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "9gdyv87W2C4",
-      "yt_views": 998
+      "yt_views": 999
     },
     {
       "date": "2026-12-25T11:46:43+00:00",
@@ -4442,7 +4442,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "gQuJZdW6jwQ",
-      "yt_views": 1016
+      "yt_views": 1019
     },
     {
       "date": "2026-12-26T08:50:05+00:00",
@@ -4461,7 +4461,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "D3tj1CpVoH8",
-      "yt_views": 676
+      "yt_views": 687
     },
     {
       "date": "2026-12-26T11:15:02+00:00",
@@ -4478,7 +4478,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "uxQ5koZs0gM",
-      "yt_views": 1041
+      "yt_views": 1057
     },
     {
       "date": "2026-12-27T01:43:10+00:00",
@@ -4514,7 +4514,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "FHbIzPVxk_s",
-      "yt_views": 1166
+      "yt_views": 1186
     },
     {
       "date": "2026-12-27T11:25:20+00:00",
@@ -4532,7 +4532,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "ml14DQwykNs",
-      "yt_views": 1130
+      "yt_views": 1144
     },
     {
       "date": "2026-12-28T02:21:20+00:00",
@@ -4551,7 +4551,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "VaGDsI7hRbQ",
-      "yt_views": 993
+      "yt_views": 1003
     },
     {
       "date": "2026-12-28T09:59:34+00:00",
@@ -4570,7 +4570,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "XShsJRcUHVg",
-      "yt_views": 687
+      "yt_views": 752
     },
     {
       "date": "2026-12-29T13:00:32+00:00",
@@ -4589,7 +4589,24 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "lv8zd3IMA8k",
-      "yt_views": 24
+      "yt_views": 1043
+    },
+    {
+      "date": "2026-12-29T23:48:15+00:00",
+      "kind": "stringart",
+      "seed": 125,
+      "melody": "minuet",
+      "timbre": "chip",
+      "title": "What will 228 bounces draw? 🎵 Name the song",
+      "duration": 64.6,
+      "why": "standout",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261229-stringart-125",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "Es2L3jo1nJk"
     }
   ],
   "followers": [
