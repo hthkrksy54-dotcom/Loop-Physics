@@ -4478,7 +4478,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "uxQ5koZs0gM",
-      "yt_views": 1063
+      "yt_views": 1065
     },
     {
       "date": "2026-12-27T01:43:10+00:00",
@@ -4532,7 +4532,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "ml14DQwykNs",
-      "yt_views": 1153
+      "yt_views": 1154
     },
     {
       "date": "2026-12-28T02:21:20+00:00",
@@ -4551,7 +4551,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "VaGDsI7hRbQ",
-      "yt_views": 1007
+      "yt_views": 1008
     },
     {
       "date": "2026-12-28T09:59:34+00:00",
@@ -4570,7 +4570,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "XShsJRcUHVg",
-      "yt_views": 808
+      "yt_views": 810
     },
     {
       "date": "2026-12-29T13:00:32+00:00",
@@ -4607,7 +4607,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Es2L3jo1nJk",
-      "yt_views": 1119
+      "yt_views": 1177
     },
     {
       "date": "2026-12-30T09:36:50+00:00",
@@ -4625,7 +4625,26 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "79dssFmgiPo"
+      "youtube_id": "79dssFmgiPo",
+      "yt_views": 251
+    },
+    {
+      "date": "2026-12-30T12:13:12+00:00",
+      "kind": "critical_mass",
+      "seed": 4,
+      "melody": "nachtmusik",
+      "timbre": "bell",
+      "title": "What if we pull out every control rod? 🎵 Name the song",
+      "duration": 75.8,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "A toy chain reaction in 3D: a platform full of glossy fuel spheres, every neutron that hits one splits it into two halves and 2–3 new neutrons. Grey bead walls (control rods) swallow neutrons. Every round rods are pulled out – the chains grow from a dozen splits to hundreds – and the last round has no rods at all.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261230-critical_mass-4",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "c7pl4TO-tRQ"
     }
   ],
   "followers": [
