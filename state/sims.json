@@ -4094,7 +4094,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "_nd35yN4UUs",
-      "yt_views": 1005
+      "yt_views": 1006
     },
     {
       "date": "2026-12-19T10:40:45+00:00",
@@ -4292,7 +4292,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "T6DOla1-mhw",
-      "yt_views": 1011
+      "yt_views": 1012
     },
     {
       "date": "2026-12-23T11:47:57+00:00",
@@ -4514,7 +4514,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "FHbIzPVxk_s",
-      "yt_views": 1200
+      "yt_views": 1202
     },
     {
       "date": "2026-12-27T11:25:20+00:00",
@@ -4532,7 +4532,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "ml14DQwykNs",
-      "yt_views": 1184
+      "yt_views": 1196
     },
     {
       "date": "2026-12-28T02:21:20+00:00",
@@ -4589,7 +4589,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "lv8zd3IMA8k",
-      "yt_views": 1051
+      "yt_views": 1052
     },
     {
       "date": "2026-12-29T23:48:15+00:00",
@@ -4607,7 +4607,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Es2L3jo1nJk",
-      "yt_views": 1192
+      "yt_views": 1194
     },
     {
       "date": "2026-12-30T09:36:50+00:00",
@@ -4645,7 +4645,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "c7pl4TO-tRQ",
-      "yt_views": 46
+      "yt_views": 49
     },
     {
       "date": "2026-12-30T23:48:49+00:00",
@@ -4664,7 +4664,24 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "yvYTYkQRup4",
-      "yt_views": 700
+      "yt_views": 936
+    },
+    {
+      "date": "2026-12-31T09:37:39+00:00",
+      "kind": "polygon",
+      "seed": 72,
+      "melody": "greensleeves",
+      "timbre": "chip",
+      "title": "Can the ball escape all 6 pentagons? 🎵 Name the song",
+      "duration": 67.6,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261231-polygon-72",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "D7gpqp6c3ko"
     }
   ],
   "followers": [
