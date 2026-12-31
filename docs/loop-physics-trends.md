@@ -1,58 +1,58 @@
 # Loop Physics – Trend-Check
 
-Stand: 2026-12-29 13:55 UTC · 137 angesagte Satisfying-Shorts der letzten 7 Tage ausgewertet · typische Länge 24 s
+Stand: 2026-12-31 13:27 UTC · 142 angesagte Satisfying-Shorts der letzten 7 Tage ausgewertet · typische Länge 27 s
 
-Diese Woche dominieren schnelle Renn- und Escape-Formate wie gate_rush und bridge_run. Wir setzen darauf, Fragen zu stellen, die zum Mitraten und Kommentieren anregen, und ergänzen sie mit kurzen, prägnanten Add‑Ons wie "Sound on" oder "Guess the song". So verbinden wir die aktuellen Trends mit unserem zufriedenstellenden Physik‑Content.
+Diese Woche dominieren Renn- und Escape-Formate wie "gate_rush" und "bridge_run". Wir kombinieren diese Trends mit unseren klassischen Ball‑und‑Ring‑Fragen und fügen passende Add‑Ons wie "Sound on" oder "Wait for the ending" hinzu. So bleibt das Format frisch, aber sofort erkennbar für die Community.
 
 ## Konzepte
 
-Neue Konzepte haben Vorrang. Warteschlange: leer. Dazwischen kommen gelaufene Konzepte nach Aufrufen gewichtet zurück; Ausreißer nach oben (mind. 1.6× Kanal-Median von 1064 Aufrufen) deutlich öfter: stringart, split_trampoline, ring_breaker, tower_drop, layer_drop, escape.
+Neue Konzepte haben Vorrang. Warteschlange: leer. Dazwischen kommen gelaufene Konzepte nach Aufrufen gewichtet zurück; Ausreißer nach oben (mind. 1.6× Kanal-Median von 1045 Aufrufen) deutlich öfter: layer_drop, escape, stringart, split_trampoline.
 
 | Konzept | Posts | Aufrufe vs. Median | bestes Video | Trend-Anteil |
 |---|---:|---:|---:|---:|
-| stringart ⭐ | 14 | ×1.84 | 11352 | 5 % |
-| split_trampoline ⭐ | 7 | ×1.78 | 5965 | 52 % |
-| ring_breaker ⭐ | 4 | ×1.67 | 3193 | 52 % |
-| tower_drop ⭐ | 9 | ×1.67 | 67071 | 80 % |
-| layer_drop ⭐ | 4 | ×1.67 | 2224 | 79 % |
-| escape ⭐ | 12 | ×1.66 | 42889 | 5 % |
-| giant_net | 6 | ×1.47 | 5097 | 46 % |
-| polygon | 9 | ×1.43 | 9230 | 1 % |
-| lava_climb | 7 | ×1.43 | 6771 | 75 % |
-| domino_scale | 5 | ×1.41 | 2417 | 4 % |
-| multiply | 5 | ×1.36 | 2129 | 3 % |
-| hole_eater | 3 | ×1.35 | 2405 | 53 % |
-| grow | 3 | ×1.33 | 2171 | 9 % |
-| hidden_shape | 6 | ×1.32 | 2679 | 52 % |
-| blade_duel | 7 | ×1.31 | 3665 | 0 % |
-| territory | 2 | ×1.29 | 1675 | 0 % |
-| pendulum | 3 | ×1.27 | 1574 | 2 % |
-| gate_rush | 6 | ×1.26 | 2806 | 98 % |
-| race | 2 | ×1.24 | 1967 | 40 % |
-| pumpkin_carve | 4 | ×1.23 | 1657 | 52 % |
-| plinko | 7 | ×1.21 | 6821 | 0 % |
-| softness_scale | 6 | ×1.16 | 2837 | 52 % |
-| bead_picture | 4 | ×1.15 | 3717 | 53 % |
-| snowball_roll | 5 | ×1.14 | 1679 | 80 % |
-| harmonograph | 5 | ×1.13 | 1635 | 8 % |
-| battle | 4 | ×1.12 | 3132 | 5 % |
-| chaos | 6 | ×1.1 | 2911 | 2 % |
-| chladni_plate | 5 | ×1.1 | 2381 | 53 % |
-| brick_core | 5 | ×1.08 | 3200 | 0 % |
-| zombie_tag | 3 | ×1.07 | 3311 | 74 % |
-| press_drill | 5 | ×1.07 | 2587 | 80 % |
-| well_duel | 5 | ×1.07 | 1374 | 52 % |
-| orb_escape | 5 | ×1.06 | 2683 | 52 % |
-| bridge_run | 2 | ×1.04 | 1154 | 96 % |
-| critical_mass | 3 | ×1.0 | 1075 | 52 % |
-| crown_race | 3 | ×1.0 | 2582 | 75 % |
-| merge_2048 | 5 | ×0.99 | 1833 | 81 % |
-| black_hole | 2 | ×0.85 | 1657 | 6 % |
-| floor_smash | 5 | ×0.67 | 2333 | 55 % |
+| layer_drop ⭐ | 4 | ×1.7 | 2224 | 66 % |
+| escape ⭐ | 12 | ×1.69 | 42889 | 1 % |
+| stringart ⭐ | 15 | ×1.69 | 11352 | 6 % |
+| split_trampoline ⭐ | 8 | ×1.62 | 5965 | 46 % |
+| tower_drop | 10 | ×1.57 | 67071 | 66 % |
+| giant_net | 6 | ×1.5 | 5097 | 42 % |
+| polygon | 9 | ×1.46 | 9230 | 5 % |
+| lava_climb | 7 | ×1.46 | 6771 | 62 % |
+| domino_scale | 5 | ×1.43 | 2417 | 7 % |
+| multiply | 5 | ×1.39 | 2129 | 2 % |
+| hole_eater | 3 | ×1.37 | 2405 | 55 % |
+| grow | 3 | ×1.36 | 2171 | 10 % |
+| hidden_shape | 6 | ×1.35 | 2679 | 46 % |
+| blade_duel | 7 | ×1.34 | 3665 | 0 % |
+| territory | 2 | ×1.32 | 1675 | 0 % |
+| pendulum | 3 | ×1.29 | 1574 | 3 % |
+| gate_rush | 6 | ×1.29 | 2806 | 92 % |
+| race | 2 | ×1.26 | 1967 | 40 % |
+| pumpkin_carve | 4 | ×1.25 | 1657 | 46 % |
+| plinko | 7 | ×1.23 | 6821 | 0 % |
+| softness_scale | 6 | ×1.18 | 2837 | 46 % |
+| bead_picture | 4 | ×1.17 | 3717 | 49 % |
+| snowball_roll | 5 | ×1.16 | 1679 | 66 % |
+| harmonograph | 5 | ×1.15 | 1635 | 8 % |
+| chladni_plate | 5 | ×1.15 | 2381 | 53 % |
+| battle | 4 | ×1.14 | 3132 | 8 % |
+| chaos | 6 | ×1.12 | 2911 | 2 % |
+| ring_breaker | 5 | ×1.11 | 3193 | 38 % |
+| brick_core | 5 | ×1.1 | 3200 | 1 % |
+| press_drill | 5 | ×1.09 | 2587 | 66 % |
+| zombie_tag | 3 | ×1.09 | 3311 | 63 % |
+| well_duel | 5 | ×1.09 | 1374 | 50 % |
+| orb_escape | 5 | ×1.08 | 2683 | 46 % |
+| bridge_run | 2 | ×1.06 | 1154 | 87 % |
+| merge_2048 | 5 | ×1.01 | 1833 | 74 % |
+| crown_race | 3 | ×1.01 | 2582 | 61 % |
+| black_hole | 2 | ×0.86 | 1657 | 8 % |
+| critical_mass | 4 | ×0.84 | 1075 | 46 % |
+| floor_smash | 5 | ×0.68 | 2333 | 52 % |
 
 ## Angesagte Schlagwörter
 
-ball, marble, run, marble run, simulation, escape, rings, ball escape, escape rings, into, balls, physics, asmr, race, song
+ball, marble, run, marble run, simulation, escape, ball escape, rings, physics, asmr, balls, escape rings, bouncingball, into, bounce
 
 ## Hashtags in den Captions
 
@@ -61,12 +61,14 @@ ball, marble, run, marble run, simulation, escape, rings, ball escape, escape ri
 ## Titel-Zusätze (werden an die Frage im Video gehängt)
 
 - … – Sound on
-- … – Guess the song
 - … – Wait for the ending
+- … – Guess the song
 - … – Listen closely
 - … – Try not to blink
-- … – Count the bounces
 - … – Feel the rhythm
+- … – Watch the bounce
+- … – Relax and watch
+- … – Enjoy the physics
 
 ## Unsere Top 10 Reels
 
