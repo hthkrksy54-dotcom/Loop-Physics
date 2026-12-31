@@ -4532,7 +4532,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "ml14DQwykNs",
-      "yt_views": 1196
+      "yt_views": 1197
     },
     {
       "date": "2026-12-28T02:21:20+00:00",
@@ -4607,7 +4607,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Es2L3jo1nJk",
-      "yt_views": 1194
+      "yt_views": 1195
     },
     {
       "date": "2026-12-30T09:36:50+00:00",
@@ -4664,7 +4664,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "yvYTYkQRup4",
-      "yt_views": 936
+      "yt_views": 939
     },
     {
       "date": "2026-12-31T09:37:39+00:00",
@@ -4681,7 +4681,26 @@
       "warnings": [
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
-      "youtube_id": "D7gpqp6c3ko"
+      "youtube_id": "D7gpqp6c3ko",
+      "yt_views": 433
+    },
+    {
+      "date": "2026-12-31T12:41:47+00:00",
+      "kind": "hole_eater",
+      "seed": 4,
+      "melody": "sugar_plum",
+      "timbre": "pluck",
+      "title": "Can the hole eat the golden tower? 🎵 Name the song",
+      "duration": 68.8,
+      "why": "rotation",
+      "quiz": true,
+      "tiktok_note": "Song-Rätsel: Originalton behalten (keinen anderen Sound wählen) – die Frage dreht sich um die Melodie.",
+      "concept": "A black hole in a platform swallows a whole city of glossy beads (3D) – a carpet of thousands of beads, cubes, trees, houses, towers – it grows with everything it eats and gets faster and faster, spiralling inwards to the golden tower in the middle. A numbered series: LEVEL #N, the tower gets two floors taller every level.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20261231-hole_eater-4",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "Ceq2fV5Yxhg"
     }
   ],
   "followers": [
