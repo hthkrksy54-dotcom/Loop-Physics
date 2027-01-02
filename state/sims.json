@@ -4311,7 +4311,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Z9t1DIC9MP8",
-      "yt_views": 1060
+      "yt_views": 1061
     },
     {
       "date": "2026-12-23T23:17:26+00:00",
@@ -4461,7 +4461,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "D3tj1CpVoH8",
-      "yt_views": 691
+      "yt_views": 692
     },
     {
       "date": "2026-12-26T11:15:02+00:00",
@@ -4551,7 +4551,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "VaGDsI7hRbQ",
-      "yt_views": 1014
+      "yt_views": 1011
     },
     {
       "date": "2026-12-28T09:59:34+00:00",
@@ -4589,7 +4589,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "lv8zd3IMA8k",
-      "yt_views": 1053
+      "yt_views": 1054
     },
     {
       "date": "2026-12-29T23:48:15+00:00",
@@ -4607,7 +4607,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Es2L3jo1nJk",
-      "yt_views": 1212
+      "yt_views": 1213
     },
     {
       "date": "2026-12-30T09:36:50+00:00",
@@ -4626,7 +4626,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "79dssFmgiPo",
-      "yt_views": 948
+      "yt_views": 949
     },
     {
       "date": "2026-12-30T12:13:12+00:00",
@@ -4664,7 +4664,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "yvYTYkQRup4",
-      "yt_views": 1087
+      "yt_views": 1086
     },
     {
       "date": "2026-12-31T09:37:39+00:00",
@@ -4682,7 +4682,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "D7gpqp6c3ko",
-      "yt_views": 902
+      "yt_views": 897
     },
     {
       "date": "2026-12-31T12:41:47+00:00",
@@ -4701,7 +4701,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "Ceq2fV5Yxhg",
-      "yt_views": 3
+      "yt_views": 2
     },
     {
       "date": "2026-12-31T23:45:30+00:00",
@@ -4719,7 +4719,7 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "gilOVLizmp0",
-      "yt_views": 998
+      "yt_views": 996
     },
     {
       "date": "2027-01-01T09:56:51+00:00",
@@ -4737,7 +4737,24 @@
         "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
       ],
       "youtube_id": "VWee0HVl3Cc",
-      "yt_views": 654
+      "yt_views": 990
+    },
+    {
+      "date": "2027-01-01T23:55:03+00:00",
+      "kind": "crown_race",
+      "seed": 12,
+      "melody": "lullaby",
+      "timbre": "glass",
+      "title": "Which colour gets 200 hits first? – Listen closely",
+      "duration": 84.0,
+      "why": "rotation",
+      "quiz": false,
+      "concept": "Four coloured balls race through a field of pinball bumpers; every bumper hit is a point and paints the bumper in that colour. The leader wears the crown – and the crown slows it down – so the lead keeps changing hands.",
+      "release": "https://github.com/hthkrksy54-dotcom/Loop-Physics/releases/tag/sims-20270101-crown_race-12",
+      "warnings": [
+        "instagram: Instagram access for @loop_physics is not working: token check failed (400): {\"error\":{\"message\":\"Error validating access token: This Instagram account needs to complete a checkpoint before it can access this app. To recover access, log in to www.instagram.com and follow the i"
+      ],
+      "youtube_id": "uz_Ns_K0YE0"
     }
   ],
   "followers": [
